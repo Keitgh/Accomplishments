@@ -14,17 +14,28 @@ Currently working through: TryHackMe **SOC Level 1** path.
 
 ### CTF competitions (2026)
 
-| Event | Date | Team | Placement |
-|-------|------|------|-----------|
-| L3m0n CTF 2026 | Nov 2026 | NxT_CTFs | 50th / 544 |
-| RedReaper Qualification 2026 | Nov 2026 | NxT_CTFs | 21st / 369 |
-| Crate-CTF 2026 (FOI, Swedish Defence Research Agency) | 21 Nov 2026 | NxT_junior (solo) | 197th: 900 pts, 9 solves, all scored by me ([diploma](certificates/crate-ctf-2026-diploma.png)) |
-| HICyberCon CTF 2026 | Nov 2026 | NxT_CTFs | 57th / 1,119 |
-| SkillBit Flash CTF (October) | Oct 2026 | NxT_CTFs | Participated (certificate) |
-| HITCON CTF 2026 | Oct 2026 | NxT_CTFs | 158th / 754 |
+| Event | Date | Team | Result | Certificate | Writeups |
+|-------|------|------|--------|-------------|----------|
+| L3m0n CTF 2026 Qualifiers | 28 Nov 2026 | NxT_CTFs | 50th / 544 | [Certificate](certificates/l3m0n-ctf-2026.webp) | [Writeups](https://happycppd.github.io/NxTWebsite/events/l3m0n-ctf-2026.html) |
+| RedReaper Qualification 2026 | 27 Nov 2026 | NxT_CTFs | 21st / 369 · 4,210 pts · 43 flags | [Certificate](certificates/redreaper-qualification-2026.webp) | [Writeups](https://happycppd.github.io/NxTWebsite/events/redreaper-qualification-2026.html) |
+| Crate-CTF 2026 (FOI, Swedish Defence Research Agency) | 21 Nov 2026 | NxT_junior (solo) | 197th · 900 pts · 9 solves, all scored by me | [Diploma](certificates/crate-ctf-2026-diploma.png) | n/a |
+| SkillBit Flash CTF (November) | 19 Nov 2026 | n/a | Competed (2-hour CTF) | [Certificate](certificates/skillbit-flash-ctf-nov-2026.webp) | n/a |
+| HICyberCon CTF 2026 | 30 Oct – 1 Nov 2026 | NxT_CTFs | 57th / 1,119 globally · 51st / 396 in Agentic AI division · 62 / 69 solved · 3,780 pts | [Certificate](certificates/hicybercon-ctf-2026.webp) | [Writeups](https://happycppd.github.io/NxTWebsite/events/hicybercon-ctf-2026.html) |
+| SkillBit Flash CTF (October) | 29 Oct 2026 | NxT_CTFs | Competed (2-hour CTF) | [Certificate](certificates/skillbit-flash-ctf-oct-2026.webp) | [Writeups](https://happycppd.github.io/NxTWebsite/events/skillbit-flash-ctf-2026-10.html) |
+| HITCON CTF 2026 | 23 Oct 2026 | NxT_CTFs | 158th / 754 | n/a | [Writeups](https://happycppd.github.io/NxTWebsite/events/hitcon-ctf-2026.html) |
 
-6 competitions in about 6 weeks, across web, crypto, forensics, OSINT, reversing and pwn categories.
-Team writeups: [NxT_CTFs](https://happycppd.github.io/NxTWebsite/writeups.html)
+7 competitions in about 6 weeks, across web, crypto, forensics, OSINT, reversing, pwn and AI categories.
+My team profile: [NxD on NxT_CTFs](https://happycppd.github.io/NxTWebsite/members/nxd.html) · All team writeups: [NxT_CTFs writeups](https://happycppd.github.io/NxTWebsite/writeups.html)
+
+### Training
+
+| Program | Date | Details | Certificate |
+|---------|------|---------|-------------|
+| ITE Intro to Capture the Flag Bootcamp 2026 (Hexcore Labs × ITE College East) | 30 Oct & 6 Nov 2026 | 8-hour hands-on intro to cybersecurity on the Hexcore Arena platform: live cyber range, ending with a mini CTF competition | [Certificate](certificates/ite-intro-to-ctf-bootcamp-2026.png) |
+
+### Projects
+
+- **HawkerFit app** (work in progress)
 
 ### TryHackMe: SOC Level 1 path (started Dec 2026)
 
