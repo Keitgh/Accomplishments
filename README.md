@@ -12,17 +12,18 @@ Currently working through: TryHackMe **SOC Level 1** path.
 
 ## Progress so far
 
-### CTF competitions (with team NxT_CTFs, 2026)
+### CTF competitions (2026)
 
-| Event | Date | Team placement |
-|-------|------|----------------|
-| L3m0n CTF 2026 | Nov 2026 | 50th / 544 |
-| RedReaper Qualification 2026 | Nov 2026 | 21st / 369 |
-| HICyberCon CTF 2026 | Nov 2026 | 57th / 1,119 |
-| SkillBit Flash CTF (October) | Oct 2026 | Participated (certificate) |
-| HITCON CTF 2026 | Oct 2026 | 158th / 754 |
+| Event | Date | Team | Placement |
+|-------|------|------|-----------|
+| L3m0n CTF 2026 | Nov 2026 | NxT_CTFs | 50th / 544 |
+| RedReaper Qualification 2026 | Nov 2026 | NxT_CTFs | 21st / 369 |
+| Crate-CTF 2026 (FOI, Swedish Defence Research Agency) | 21 Nov 2026 | NxT_junior (solo) | 197th: 900 pts, 9 solves, all scored by me ([diploma](certificates/crate-ctf-2026-diploma.png)) |
+| HICyberCon CTF 2026 | Nov 2026 | NxT_CTFs | 57th / 1,119 |
+| SkillBit Flash CTF (October) | Oct 2026 | NxT_CTFs | Participated (certificate) |
+| HITCON CTF 2026 | Oct 2026 | NxT_CTFs | 158th / 754 |
 
-5 competitions in about 6 weeks, across web, crypto, forensics, OSINT, reversing and pwn categories.
+6 competitions in about 6 weeks, across web, crypto, forensics, OSINT, reversing and pwn categories.
 Team writeups: [NxT_CTFs](https://happycppd.github.io/NxTWebsite/writeups.html)
 
 ### TryHackMe: SOC Level 1 path (started Dec 2026)
