@@ -35,7 +35,17 @@ My team profile: [NxD on NxT_CTFs](https://happycppd.github.io/NxTWebsite/member
 
 ### Projects
 
-- **HawkerFit app** (work in progress)
+#### [HawkerFit](https://github.com/Keitgh/hawkerfit): AI hawker food & nutrition guide for Singapore *(work in progress)*
+
+A web app that helps people in Singapore decide where and what to eat at hawker centres, and see roughly how healthy it is.
+
+- **Find food:** location-first home page, "spin" for a random hawker centre, meal suggestions by time of day, live weather and cleaning-closure info
+- **AI nutrition scan:** snap a photo of food or a menu to get estimated calories and macros (Claude API)
+- **Community:** stall directory with menus and prices, community ratings with anti-cheat checks, filters, and an admin page
+- **Abuse protection:** per-visitor and site-wide daily limits on AI calls, so the API can't be spammed or run up a bill
+- **Built with:** Python, FastAPI, Uvicorn, Claude API (Anthropic), NEA open data via data.gov.sg; deployable on Render
+
+**Next up:** still in active development.
 
 ### TryHackMe: SOC Level 1 path (started Dec 2026)
 
