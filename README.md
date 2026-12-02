@@ -37,6 +37,9 @@ My team profile: [NxD on NxT_CTFs](https://happycppd.github.io/NxTWebsite/member
 
 #### [HawkerFit](https://github.com/Keitgh/hawkerfit): AI hawker food & nutrition guide for Singapore *(work in progress)*
 
+**🔗 Live: [hawkerfit.onrender.com](https://hawkerfit.onrender.com)** · [Source code](https://github.com/Keitgh/hawkerfit)
+*(Free hosting: the first visit after a quiet spell can take about a minute to wake up.)*
+
 A web app that helps people in Singapore decide where and what to eat at hawker centres, and see roughly how healthy it is.
 
 - **Find food:** location-first home page, "spin" for a random hawker centre, meal suggestions by time of day, live weather and cleaning-closure info
